@@ -1,0 +1,22 @@
+{
+  "name": "excel-visualizer",
+  "version": "1.0.0",
+  "description": "Excel数据可视化分析工具 - 纯前端轻量级解决方案",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "element-plus": "^2.5.0",
+    "xlsx": "^0.18.5",
+    "echarts": "^5.5.0",
+    "file-saver": "^2.0.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
